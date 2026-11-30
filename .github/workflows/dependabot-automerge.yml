@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   workflow_run:
-    workflows: ["Maven Builds"]
+    workflows: ["Maven Build"]
     types: [completed]
 
 permissions:
