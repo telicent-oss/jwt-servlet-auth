@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796630720239,
+  "lastUpdate": 1797235528143,
   "repoUrl": "https://github.com/telicent-oss/jwt-servlet-auth",
   "entries": {
     "JWTAuthBenchmarks": [
@@ -4938,6 +4938,118 @@ window.BENCHMARK_DATA = {
           {
             "name": "io.telicent.servlet.auth.jwt.benchmarks.SignedJwtVerifierBenchmark.verifyJwtCached",
             "value": 804510.5496011886,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "db97359d17df742fc73cd1f93d6522213c35c36d",
+          "message": "Bump the patches group with 5 updates (#174)\n\nBumps the patches group with 5 updates:\n\n| Package | From | To |\n| --- | --- | --- |\n| org.eclipse.jetty:jetty-server | `12.1.15` | `12.1.16` |\n| org.eclipse.jetty.ee9:jetty-ee9-servlet | `12.1.15` | `12.1.16` |\n| org.eclipse.jetty.ee8:jetty-ee8-servlet | `12.1.15` | `12.1.16` |\n| org.eclipse.jetty.ee8:jetty-ee8-webapp | `12.1.15` | `12.1.16` |\n| org.eclipse.jetty.ee9:jetty-ee9-webapp | `12.1.15` | `12.1.16` |\n\n\nUpdates `org.eclipse.jetty:jetty-server` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee9:jetty-ee9-servlet` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee8:jetty-ee8-servlet` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee8:jetty-ee8-webapp` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee9:jetty-ee9-webapp` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee9:jetty-ee9-servlet` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee8:jetty-ee8-servlet` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee8:jetty-ee8-webapp` from 12.1.15 to 12.1.16\n\nUpdates `org.eclipse.jetty.ee9:jetty-ee9-webapp` from 12.1.15 to 12.1.16\n\n---\nupdated-dependencies:\n- dependency-name: org.eclipse.jetty:jetty-server\n  dependency-version: 12.1.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee9:jetty-ee9-servlet\n  dependency-version: 12.1.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee8:jetty-ee8-servlet\n  dependency-version: 12.1.16\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee8:jetty-ee8-webapp\n  dependency-version: 12.1.16\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee9:jetty-ee9-webapp\n  dependency-version: 12.1.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee9:jetty-ee9-servlet\n  dependency-version: 12.1.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee8:jetty-ee8-servlet\n  dependency-version: 12.1.16\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee8:jetty-ee8-webapp\n  dependency-version: 12.1.16\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: patches\n- dependency-name: org.eclipse.jetty.ee9:jetty-ee9-webapp\n  dependency-version: 12.1.16\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: patches\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-07T10:36:18Z",
+          "url": "https://github.com/telicent-oss/jwt-servlet-auth/commit/db97359d17df742fc73cd1f93d6522213c35c36d"
+        },
+        "date": 1797235527752,
+        "tool": "jmh",
+        "benches": [
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.JwtParserBuilderBenchmark.buildParserDefault",
+            "value": 9894.658088470036,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.JwtParserBuilderBenchmark.buildParserSharedDeserializer",
+            "value": 9378.394114412496,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.PathExclusionBenchmark.exactMatch",
+            "value": 643890.788064485,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.PathExclusionBenchmark.exactMiss",
+            "value": 550734.613857186,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.PathExclusionBenchmark.multiWildcardMatch",
+            "value": 11235.133858134504,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.PathExclusionBenchmark.multiWildcardMiss",
+            "value": 14329.220142545437,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.PathExclusionBenchmark.wildcardMatch",
+            "value": 137710.844175716,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.PathExclusionBenchmark.wildcardMiss",
+            "value": 170108.66108143236,
+            "unit": "ops/ms",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.RolesHelperBenchmark.coldIsUserInRole",
+            "value": 16547159.212764252,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.RolesHelperBenchmark.warmIsUserInRole",
+            "value": 201722318.19577935,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.SignedJwtVerifierBenchmark.createVerifierAndVerify",
+            "value": 129456.56378556923,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.SignedJwtVerifierBenchmark.verifyEs256Jwt",
+            "value": 2048.425328299163,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.SignedJwtVerifierBenchmark.verifyEs256JwtCached",
+            "value": 817669.2258306397,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.SignedJwtVerifierBenchmark.verifyJwt",
+            "value": 132527.50780349606,
+            "unit": "ops/s",
+            "extra": "iterations: 5\nforks: 1\nthreads: 1"
+          },
+          {
+            "name": "io.telicent.servlet.auth.jwt.benchmarks.SignedJwtVerifierBenchmark.verifyJwtCached",
+            "value": 883431.1984047832,
             "unit": "ops/s",
             "extra": "iterations: 5\nforks: 1\nthreads: 1"
           }
