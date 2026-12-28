@@ -133,7 +133,7 @@
         <plugin.compiler>3.16.0</plugin.compiler>
         <plugin.cyclonedx>2.9.3</plugin.cyclonedx>
         <plugin.dependency>3.11.0</plugin.dependency>
-        <plugin.enforcer>3.7.0</plugin.enforcer>
+        <plugin.enforcer>3.8.0</plugin.enforcer>
         <plugin.jacoco>0.8.16</plugin.jacoco>
         <plugin.jar>3.5.1</plugin.jar>
         <plugin.javadoc>3.12.0</plugin.javadoc>
@@ -142,7 +142,7 @@
         <plugin.release>3.3.1</plugin.release>
         <plugin.shade>3.6.2</plugin.shade>
         <plugin.sonar>5.9.0.7382</plugin.sonar>
-        <plugin.source>3.4.0</plugin.source>
+        <plugin.source>3.5.0</plugin.source>
         <plugin.surefire>3.7.0</plugin.surefire>
         <plugin.versions>2.26.0</plugin.versions>
 
@@ -164,7 +164,7 @@
         <dependency.servlet5>5.0.0</dependency.servlet5>
         <dependency.slf4j>2.0.20</dependency.slf4j>
         <dependency.slf4j-test>3.0.3</dependency.slf4j-test>
-        <dependency.testng>7.12.0</dependency.testng>
+        <dependency.testng>7.13.0</dependency.testng>
     </properties>
 
     <dependencies>
